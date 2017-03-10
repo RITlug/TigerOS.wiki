@@ -8,11 +8,11 @@ for executables not able to run standalone
 eg
 jflap.desktop
 --------------
-[Desktop Entry]
-Encoding=UTF-8
-Version=1.0
-Type=Application
-Terminal=false
-Exec=java -jar /path/jflap/jar/file
-Name=My Application
-Icon=/path/to/icon
+[Desktop Entry]  
+Encoding=UTF-8  
+Version=1.0  
+Type=Application  
+Terminal=false  
+Exec=java -jar /path/jflap/jar/file  
+Name=My Application  
+Icon=/path/to/icon  
