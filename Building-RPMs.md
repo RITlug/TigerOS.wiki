@@ -1,7 +1,8 @@
 See [building RPMs for Fedora](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)
 ## Special notes for TigerOS
-* package signing occurs on the server, let the admin know when new SRPMs are in git
-* packages that do not replace upstream Fedora version should install into /usr/local/bin or an appropriate directory in accordance with FHS
+* Package signing occurs on the server, let the admin know when new SRPMs are in git.
+* Packages that do not replace upstream Fedora version should install into /usr/local/bin or an appropriate directory in accordance with FHS.
+* Packages that do replace the upstream Fedora version should include a conflicts and an obsoletes statement for the Fedora package it replaces. All packages that replace upstream versions should be tested to ensure compatibility.
 ## Basic process
 1. Get sources
 2. Write spec file
