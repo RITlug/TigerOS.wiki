@@ -3,9 +3,16 @@ See [building RPMs for Fedora](https://fedoraproject.org/wiki/How_to_create_an_R
 * Package signing occurs on the server, let the admin know when new SRPMs are in git.
 * Packages that do not replace upstream Fedora version should install into /usr/local/bin or an appropriate directory in accordance with FHS.
 * Packages that do replace the upstream Fedora version should include a conflicts and an obsoletes statement for the Fedora package it replaces. All packages that replace upstream versions should be tested to ensure compatibility.
-## Basic process
+## Typical workflow for creating a new TigerOS specific package
 1. Get sources
 2. Write spec file
 3. Create source tarball (naming of directories should match the spec file, usually packagename-version)
-4. Run `fedpkg --releasever f25 local` in the directory with the tarball and spec
+4. Run `fedpkg --releasever f25 mockbuild` in the directory with the tarball and spec
 5. Add the SRPM to git, notify admin that package is ready
+## Typical workflow for updating existing TigerOS specific packages
+1. Edit sources in git if applicable
+2. Add new sources to git
+3. Recreate source tarball
+4. Edit specfile for new version and add changelog entry(alternatively use `rpmdev-bumpspec`)
+5. Run `fedpkg --releasever f25 mockbuild` in the directory with the tarball and spec
+6. Add the SRPM to git, notify admin that package is ready
