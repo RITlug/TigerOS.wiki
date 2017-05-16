@@ -4,12 +4,13 @@ For now this will act as a place for team members to put work flows that have no
 ## For perm issues when uploading to server:
 to see current octal perms stat -c "%a %n" /path/to/dir
 
-`semanage fcontext -a -t httpd_sys_content_t "/path/to/dir(/.*)?"`
+`semanage fcontext -a -t [context] "/path/to/dir(/.*)?"`
 
-`semanage fcontext -a -t httpd_sys_content_t "/path/to/file"`
+`semanage fcontext -a -t [context] "/path/to/file"`
 
 `restorecon /path/to/file`
-All files under /srv should be owned by nginx and 
+
+All files under /srv should be owned by the webserver and have appropriate perms 
 
 ## Kickstart syntax reference
 [https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html)
