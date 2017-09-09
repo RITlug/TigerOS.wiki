@@ -8,3 +8,5 @@
 5. Run `ci-build-mock.sh` to generate live cd
 6. Run `ci-pungi.sh` to generate the source ISO
 7. Verify all permissions and locations for generated files
+
+Info about another effort to build Fedora ISOs that may be helpful for debugging the build process [Fedora Respins SIG](https://pagure.io/RespinsSIG/Updated-Lives)
