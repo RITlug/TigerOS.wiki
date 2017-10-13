@@ -1,0 +1,48 @@
+This page is used as a meeting agenda for the weekly TigerOS contributor meeting. Every week, this wiki page is updated with weekly announcements or discussion topics for the next meeting. The template always stays the same, but the content changes based on what we're doing during the week.
+
+TigerOS contributors are encouraged to add any announcements or tickets they'd like to discuss to the agenda _before the meeting_.
+
+
+# Agenda
+
+| Topic                           | Time          |
+|---------------------------------|---------------|
+| Arrival / welcome               | 5 min.        |
+| Announcements                   | 5 min.        |
+| Action items from last meeting  | 10-20 min.    |
+| Tickets                         | 30 min.       |
+| Open floor                      | Any time left |
+
+
+# Announcements
+
+Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
+
+* Announcement example of something to share
+    * Extra details, maybe a hyperlink (if necessary)
+* 
+
+
+# Action items from last meeting
+
+During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
+
+* **@jflory7**: Example action item (_due_: 2024-01-01)
+* **@axk4545**: 
+* **@ctmartin**: Have a shell of the build automation, like a first "draft" (_due_: 2017-10-20)
+
+
+# Tickets
+
+Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier when everyone is in the same room looking at the same things. This will probably take around 30 minutes. Items can just be ticket numbers or they can have some details.
+
+* #1: (Example) see latest comments, let's figure out the blocking issue
+* 
+
+
+# Open floor
+
+Anything that doesn't belong anywhere else fits into open floor.
+
+* Example of something to talk about…
+* 
