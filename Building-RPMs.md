@@ -6,7 +6,7 @@ See [building RPMs for Fedora](https://fedoraproject.org/wiki/How_to_create_an_R
 1. Get sources
 2. Write spec file
 3. Create source tarball (naming of directories MUST match the spec file, usually packagename-version)
-4. Run `fedpkg --release [fedora release] mockbuild` in the directory with the tarball and spec
+4. Run `fedpkg --release [fedora release in the form f[number]] mockbuild` in the directory with the tarball and spec
 5. Add the SRPM to the staging area, notify admin that package is ready
 6. Once admin notifies you that the package has been signed and the repo updated, download the new SRPM and add it to git
 ## Typical workflow for updating existing TigerOS specific packages
@@ -15,6 +15,6 @@ See [building RPMs for Fedora](https://fedoraproject.org/wiki/How_to_create_an_R
    2. Add changed raw sources to git
 2. Edit specfile for new version and add changelog entry(alternatively use `rpmdev-bumpspec`)
 3. Recreate source tarball 
-4. Run `fedpkg --release [fedora release] mockbuild` in the directory with the tarball and spec
+4. Run `fedpkg --release [fedora release in the form f[number]] mockbuild` in the directory with the tarball and spec
 5. Add the SRPM to the staging area, notify admin that package is ready
 6. Once admin notifies you that the package has been signed and the repo updated, download the new SRPM and add it to git
