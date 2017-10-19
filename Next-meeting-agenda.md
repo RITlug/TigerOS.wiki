@@ -18,9 +18,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-* Announcement example of something to share
-    * Extra details, maybe a hyperlink (if necessary)
-* 
+*UEFI installs currently broken, investigating
+*No new builds this week
 
 
 # Action items from last meeting
@@ -28,7 +27,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 * **@jflory7**: Example action item (_due_: 2024-01-01)
-* **@axk4545**: 
+* **@axk4545**: Start on packaging dash to dock
 * **@ctmartin**: Have a shell of the build automation, like a first "draft" (_due_: 2017-10-20)
 
 
@@ -36,13 +35,16 @@ During a meeting, action items might be assigned to team members for the next we
 
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier when everyone is in the same room looking at the same things. This will probably take around 30 minutes. Items can just be ticket numbers or they can have some details.
 
-* #1: (Example) see latest comments, let's figure out the blocking issue
-* 
+* #58 still under investigation, may be mock related comparing working with respins and Korora devs
+* #45 would someone like to take on creating a lockscreen? should this be added to our UI package?
+* #46 this would be in the GDM conf. Can we action this to be added to our UI package?
+* #35 is now an issue again as we will be including the GNOME wallpaper package. cation item to investigate how this works
 
 
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* Example of something to talk about…
+* Do we want a general UI tweaks package? What should it have?
+* Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
 * 
