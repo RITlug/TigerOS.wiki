@@ -53,3 +53,5 @@ Anything that doesn't belong anywhere else fits into open floor.
     * Bundle out scripts in several different package formats. (deb, rpm, bash...).
     * Probably wouldn't require as much maintenance as it seems: software for departments doesn't change very often.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
+* **@Tjzabel** suggested a "bridge" of some sort for the CS department's *try* software. 
+    * Some software won't be available for repackaging, either due to licencing, or by design. The creation of "bridges" is worth discussing.
