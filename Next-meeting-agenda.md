@@ -51,6 +51,5 @@ Anything that doesn't belong anywhere else fits into open floor.
 * Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
 * Move to being distro (and possibly DE) agnostic
     * Bundle out scripts in several different package formats. (deb, rpm, bash...).
-    * Probably wouldn't require as much maintenance as it seems.
-	* Specialized software for departments doesn't change very often.
+    * Probably wouldn't require as much maintenance as it seems: software for departments doesn't change very often.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
