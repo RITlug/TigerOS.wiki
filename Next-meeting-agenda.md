@@ -49,4 +49,4 @@ Anything that doesn't belong anywhere else fits into open floor.
 
 * Do we want a general UI tweaks package? What should it have?
 * Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
-* 
+* Move to being distro (and possibly DE) agnostic
