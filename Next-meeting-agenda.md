@@ -27,11 +27,10 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@jflory7**: Example action item (_due_: 2024-01-01)
+* **@Tjzabel**: UEFI logs to axk4545 (_due_: 2017-10-27)
 * **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-17)
-* **@ctmartin**: investigate options to be distro agnostic (_due_: 2017-10-27), rerun build (_due_: 2017-10-20, 4PM)
-* **@Tjzabel**: dark theme, test UEFI build, lockscreen, clock
-* **@josh1147582**: wifi setup tutorial (_due_: 2017-11-03)
+* **@ctmartin**: More CI
+* **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality)
 
 
 # Tickets
