@@ -1,4 +1,4 @@
-This page is used as a meeting agenda for the weekly TigerOS contributor meeting. Every week, this wiki page is updated with weekly announcements or discussion topics for the next meeting. The template always stays the same, but the content changes based on what we're doing during the week.
+This page is used as a meeting agenda for the weekly TigerOS contributor meeting. Every week, this wiki page is updated with weekly announcements or discussion topics for the next meeting. The template always stays the same, but the content changes based on what we're doing during the week. You can find past revisions / versions of this page [here](https://github.com/RITlug/TigerOS/wiki/Next-meeting-agenda/_history "TigerOS meeting agenda history").
 
 TigerOS contributors are encouraged to add any announcements or tickets they'd like to discuss to the agenda _before the meeting_.
 
