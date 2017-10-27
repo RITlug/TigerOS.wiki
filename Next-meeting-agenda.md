@@ -39,7 +39,7 @@ During a meeting, action items might be assigned to team members for the next we
 
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
 
-* #58 still under investigation, may be mock related comparing working with respins and Korora devs
+* #58 still under investigation, may be mock or install class related working with Fedora community to resolve but need logs
 * #55 when can we have prototypes/mockups?
 
 
@@ -54,7 +54,5 @@ Anything that doesn't belong anywhere else fits into open floor.
     * Bundle out scripts in several different package formats. (deb, rpm, bash...).
     * Probably wouldn't require as much maintenance as it seems: software for departments doesn't change very often.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
-* **@Tjzabel** suggested a "bridge" of some sort for the CS department's *try* software. 
-    * Some software won't be available for repackaging, either due to licencing, or by design. The creation of "bridges" is worth discussing.
 * **@jflory7**: How we store meeting minutes / notes
     * Take 5-10 minutes after every meeting to update ticket comments / metadata?
