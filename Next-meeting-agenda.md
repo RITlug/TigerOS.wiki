@@ -54,3 +54,5 @@ Anything that doesn't belong anywhere else fits into open floor.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
 * **@jflory7**: How we store meeting minutes / notes
     * Take 5-10 minutes after every meeting to update ticket comments / metadata?
+* **@jflory7**: Rochester Mini Maker Faire
+* **@jflory7**: Let's write about TigerOS
