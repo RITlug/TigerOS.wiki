@@ -18,7 +18,7 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-* [Example] New software added to package collection (@jflory7)
+* [Example] New software added to package collection (**@jflory7**)
 * UEFI installs currently broken, investigating
 * No new builds this week
 
@@ -57,5 +57,5 @@ Anything that doesn't belong anywhere else fits into open floor.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
 * **@Tjzabel** suggested a "bridge" of some sort for the CS department's *try* software. 
     * Some software won't be available for repackaging, either due to licencing, or by design. The creation of "bridges" is worth discussing.
-* @jflory7: How we store meeting minutes / notes
+* **@jflory7**: How we store meeting minutes / notes
     * Take 5-10 minutes after every meeting to update ticket comments / metadata?
