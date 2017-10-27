@@ -18,8 +18,9 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-*UEFI installs currently broken, investigating
-*No new builds this week
+* [Example] New software added to package collection (@jflory7)
+* UEFI installs currently broken, investigating
+* No new builds this week
 
 
 # Action items from last meeting
@@ -28,14 +29,15 @@ During a meeting, action items might be assigned to team members for the next we
 
 * **@jflory7**: Example action item (_due_: 2024-01-01)
 * **@axk4545**: fix/cleanup dash to dock
-* **@ctmartin**: investigate options to be distro agnostic(_due_: 2017-10-27), rerun build(_due_: 2017-10-20, 4PM)
+* **@ctmartin**: investigate options to be distro agnostic (_due_: 2017-10-27), rerun build (_due_: 2017-10-20, 4PM)
 * **@Tjzabel**: dark theme, test UEFI build, lockscreen, clock
 * **@axk4545**: MakerFaire stuff (demo machine, maybe Ubuntu too?) 
 * **@josh1147582**: wifi setup tutorial 
 
+
 # Tickets
 
-Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier when everyone is in the same room looking at the same things. This will probably take around 30 minutes. Items can just be ticket numbers or they can have some details.
+Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
 
 * #58 still under investigation, may be mock related comparing working with respins and Korora devs
 * #45 would someone like to take on creating a lockscreen? should this be added to our UI package?
@@ -55,3 +57,5 @@ Anything that doesn't belong anywhere else fits into open floor.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
 * **@Tjzabel** suggested a "bridge" of some sort for the CS department's *try* software. 
     * Some software won't be available for repackaging, either due to licencing, or by design. The creation of "bridges" is worth discussing.
+* @jflory7: How we store meeting minutes / notes
+    * Take 5-10 minutes after every meeting to update ticket comments / metadata?
