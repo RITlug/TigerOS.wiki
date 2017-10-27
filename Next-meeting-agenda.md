@@ -19,8 +19,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 * [Example] New software added to package collection (**@jflory7**)
-* UEFI installs currently broken, investigating
-* No new builds this week
+* UEFI installs currently broken, investigating but need logs
+* New build using CI on a private dev instance. It worked! \o/
 
 
 # Action items from last meeting
@@ -40,9 +40,7 @@ During a meeting, action items might be assigned to team members for the next we
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
 
 * #58 still under investigation, may be mock related comparing working with respins and Korora devs
-* #45 would someone like to take on creating a lockscreen? should this be added to our UI package?
-* #46 this would be in the GDM conf. Can we action this to be added to our UI package?
-* #35 is now an issue again as we will be including the GNOME wallpaper package. cation item to investigate how this works
+* #55 when can we have prototypes/mockups?
 
 
 # Open floor
@@ -51,7 +49,8 @@ Anything that doesn't belong anywhere else fits into open floor.
 
 * Do we want a general UI tweaks package? What should it have?
 * Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
-* Move to being distro (and possibly DE) agnostic
+* What is our userbase and where do we want to target?
+* Some notes on direction
     * Bundle out scripts in several different package formats. (deb, rpm, bash...).
     * Probably wouldn't require as much maintenance as it seems: software for departments doesn't change very often.
     * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
