@@ -1,12 +1,11 @@
 # Building TigerOS ISOs
-1. Verify that all RPMs and SRPMs are up to date on the download host 
-2. Verify that all kickstarts are up to date in git
-3. Pull latest build scripts from git
-4. Edit ci-build-mock.sh and ci-pungi.sh to point to the appropriate kickstart
-   * For testing ISOs: https://raw.githubusercontent.com/RITlug/TigerOS/devel/tigeros.ks
-   * For release ISOs: https://raw.githubusercontent.com/RITlug/TigerOS/master/tigeros.ks
-5. Run `ci-build-mock.sh` to generate live cd
-6. Run `ci-pungi.sh` to generate the source ISO
-7. Verify all permissions and locations for generated files
+1. Make sure the following packages are installed:
+  - mock
+  - git
+3. Clone the repo `https://github.com/ritlug/tigeros` - if you want the devel branch, use `-b devel` (if you already have it cloned you can use `git pull` instead)
+4. cd into the git folder (`cd tigeros/`)
+5. make sure the `make-iso.sh` file is executable (`chmod +x make-iso.sh`)
+6. Run `make-iso.sh` as root (`sudo ./make-iso.sh`)
+7. Wait for mock to finish running. This can take a long time (40+ minutes on a good computer).
 
 Info about another effort to build Fedora ISOs that may be helpful for debugging the build process [Fedora Respins SIG](https://pagure.io/RespinsSIG/SOPs)
