@@ -1,6 +1,9 @@
-TigerOS currently has CI through a Jenkins CI server that triggers a run of the ci-build-mock or ci-build script on pushes to the master branch of this repo. 
+TigerOS currently has CI through a Jenkins CI server that triggers a run of the `ci-build-mock.sh` and `ci-build.sh` scripts on pushes to the master branch of this repo. 
 
-The jenkins instance is currently configured to run scripts from the root directory of the cloned repo.
+The scripts are meant to be run from the root folder of the repo (the same folder that `make-iso.sh` and `README.md` are in).
+
+## Basic setup
+There is an Ansible playbook that can be found in the `build-scripts/` folder which can be used for provisioning the build box.
 
 ## Jenkins Config
 ```
