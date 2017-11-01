@@ -1,4 +1,7 @@
 # Building TigerOS ISOs
+
+**These instructions are for manually building the ISO, if you want to automate the process, please see the [TigerOS CI](https://github.com/RITlug/TigerOS/wiki/TigerOS-CI) page instead.**
+
 1. Make sure the following packages are installed:
   - mock
   - git
