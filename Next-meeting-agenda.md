@@ -36,21 +36,15 @@ During a meeting, action items might be assigned to team members for the next we
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
 
 * #58 still under investigation, may be mock or install class related working with Fedora community to resolve but need logs
-* #55 when can we have prototypes/mockups?
+* any other issues members want to bring up
+* website
 
 
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* Do we want a general UI tweaks package? What should it have?
 * Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
 * What is our userbase and where do we want to target?
-* Some notes on direction
-    * Bundle out scripts in several different package formats. (deb, rpm, bash...).
-    * Probably wouldn't require as much maintenance as it seems: software for departments doesn't change very often.
-    * Would either need to be self-hosted, or spread across different hosts (COPR, Launchpad, etc.).
-* **@jflory7**: How we store meeting minutes / notes
-    * Take 5-10 minutes after every meeting to update ticket comments / metadata?
 * **@jflory7**: Rochester Mini Maker Faire
 * **@jflory7**: Let's write about TigerOS
