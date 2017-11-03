@@ -25,12 +25,13 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@Tjzabel**: UEFI logs to axk4545 (_due_: 2017-10-27)
 * **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-17)
 * **@ctmartin**: More CI
 * **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality)
-
-
+* **@axk4545**: sort out website PR
+* **@axk4545**: work with @ctmartin to standardize nginx setup and modify build scripts as needed
+* **@Josh1147582**: intro to TigerOS project article
+* **@axk4545**: work with @shneidy to get mirror for MakerFaire
 # Tickets
 
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
