@@ -18,10 +18,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-* [Example] New software added to package collection (**@jflory7**)
-* UEFI installs currently broken, investigating but need logs
-* New build using CI on a private dev instance. It worked! \o/
-
+* pretty quiet this week
+* CI progress being made
 
 # Action items from last meeting
 
