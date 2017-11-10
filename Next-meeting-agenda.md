@@ -21,6 +21,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 * pretty quiet this week
 * CI progress being made
 
+
 # Action items from last meeting
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
@@ -31,14 +32,13 @@ During a meeting, action items might be assigned to team members for the next we
 * **@axk4545**: work with @ctmartin to standardize nginx setup and modify build scripts as needed
 * **@axk4545**: get dconf keys for dash to dock and gnome tweaks for @ctmartin
 * **@Josh1147582**: intro to TigerOS project article
-* **@jflory7**: work with @schneidy to get mirror for MakerFaire
+
+
 # Tickets
 
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
 
-* #58 still under investigation, may be mock or install class related working with Fedora community to resolve but need logs
-* any other issues members want to bring up
-* website
+**[See all meeting tickets here](https://github.com/RITlug/TigerOS/labels/meeting)**
 
 
 # Open floor
