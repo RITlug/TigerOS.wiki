@@ -18,9 +18,9 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-* pretty quiet this week
-* CI progress being made
-
+* would like to get tweaks package rolling
+* new upstream Fedora release- should try to catch up when we can
+* where is build system progress? blocker for move to F27 base.
 
 # Action items from last meeting
 
@@ -44,9 +44,4 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
-
-* Can someone reach out to/check in with 3rd party upstreams about their plans for packaging?
-* What is our userbase and where do we want to target?
-  * User base is settled as end users and MAGIC center as test of labs readiness
-* **@jflory7**: Rochester Mini Maker Faire
-* **@jflory7**: Let's write about TigerOS
+* where do we want external contributors to focus their efforts? make a list or use labeling
