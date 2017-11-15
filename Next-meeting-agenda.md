@@ -26,12 +26,11 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-17)
+* **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-26)
 * **@ctmartin**: More CI
 * **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality)
 * **@axk4545**: work with @ctmartin to standardize nginx setup and modify build scripts as needed
 * **@axk4545**: get dconf keys for dash to dock and gnome tweaks for @ctmartin
-* **@Josh1147582**: intro to TigerOS project article
 
 
 # Tickets
@@ -44,4 +43,6 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
+
 * where do we want external contributors to focus their efforts? make a list or use labeling
+* Maker Faire prep!
