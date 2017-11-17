@@ -30,6 +30,7 @@ During a meeting, action items might be assigned to team members for the next we
 * **@ctmartin**: More CI
 * **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality)
 * **@axk4545**: work with @ctmartin to standardize nginx setup and modify build scripts as needed
+* **@axk4545**: get steps for building an RPM for @ctmartin
 * **@axk4545**: get dconf keys for dash to dock and gnome tweaks for @ctmartin
 
 
