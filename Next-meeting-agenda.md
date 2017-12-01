@@ -47,6 +47,4 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* Website on http://ritlug.com/TigerOS - move to subdomain later? Also, all lowercase "/tigeros" doesn't work
-* where do we want external contributors to focus their efforts? make a list or use labeling
-* Maker Faire prep!
+* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved?
