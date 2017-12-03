@@ -15,3 +15,8 @@ cd tigeros/
 git pull
 sudo build-scripts/ci-build-mock.sh
 ```
+
+## New Docker config for Jenkins (WIP)
+```
+rm -rf out/ && docker build . -tag tigerosbuild && docker run -v "$(pwd)"/out:/app:z --priveleged=true --network=bridge tigerosbuild
+```
