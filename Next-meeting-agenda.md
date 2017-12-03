@@ -27,11 +27,9 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 * **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-26)
-* **@ctmartin**: File a new ticket for the USB drive issue (_due_: 2017-12-01)
-* **@ctmartin**: Dockerize the CI environment (_due_: 2017-12-01)
+* **@ct-martin**: Dockerize the CI environment (_due_: 2017-12-01)
 * **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality) (_due_: 2017-12-01)
 * **@axk4545**: Correct SELinux context flags for build box web server (_due_: 2017-12-01)
-* **@axk4545**: Get instructions to @ctmartin for building outside Mock (_due_: 2017-12-01)
 * **@axk4545**: Provide step-by-step process for building RPMs inside of CI environment (_due_: 2017-12-01)
 * **@axk4545**: Get dconf keys for dash to dock and GNOME tweaks for @ctmartin, @Tjzabel (_due_: 2017-12-01)
 
@@ -47,4 +45,5 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved?
+* Do we want to remove RPMfusion? Do we still need it?
+* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved? *decided to make a focus for the very beginning of next semester as we should have a first release by then*
