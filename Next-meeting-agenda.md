@@ -28,8 +28,6 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 * **@axk4545**: Get dconf keys for dash to dock and GNOME tweaks for @ctmartin, @Tjzabel (_due_: winter break / spring semester)
-* Where do members personally want to focus efforts? 
-* find work for @Josh1147582
 
 
 # Tickets
