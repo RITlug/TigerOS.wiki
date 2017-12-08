@@ -26,7 +26,6 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@Tjzabel**: Write introduction article about TigerOS for Opensource.com (_due_: 2017-11-26)
 * **@ct-martin**: Dockerize the CI environment (_due_: 2017-12-01)
 * **@Tjzabel**: GTK UI Mockup/Prototype (doesn't have to do package functionality) (_due_: 2017-12-01)
 * **@axk4545**: Correct SELinux context flags for build box web server (_due_: 2017-12-01)
