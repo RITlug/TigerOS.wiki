@@ -19,8 +19,9 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 
-* See open floor for big picture items.
-* where is build system progress? blocker for move to F27 base.
+* 
+* 
+* 
 
 
 # Action items from last meeting
@@ -28,6 +29,8 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 * **@axk4545**: Get dconf keys for dash to dock and GNOME tweaks for @ctmartin, @Tjzabel (_due_: winter break / spring semester)
+* 
+* 
 
 
 # Tickets
@@ -40,7 +43,6 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
+
 * How does the team feel about our progress? (One at a time)
-* What do we need to prep for next semester?
-* Do we want to remove RPMfusion? Do we still need it?
 * where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved? (I think this is connected to )-> *decided to make a focus for the very beginning of next semester as we should have a first release by then*
