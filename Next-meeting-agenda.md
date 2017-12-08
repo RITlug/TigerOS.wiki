@@ -18,8 +18,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
-* would like to get tweaks package rolling
-* new upstream Fedora release- should try to catch up when we can
+
+* See open floor for big picture items.
 * where is build system progress? blocker for move to F27 base.
 
 # Action items from last meeting
@@ -32,8 +32,8 @@ During a meeting, action items might be assigned to team members for the next we
 * **@axk4545**: Correct SELinux context flags for build box web server (_due_: 2017-12-01)
 * **@axk4545**: Provide step-by-step process for building RPMs inside of CI environment (_due_: 2017-12-01)
 * **@axk4545**: Get dconf keys for dash to dock and GNOME tweaks for @ctmartin, @Tjzabel (_due_: 2017-12-01)
-
-
+* Where do members personally want to focus efforts? 
+* find work for @Josh1147582
 # Tickets
 
 Tickets are where most of the meeting time is devoted to. This is when we discuss things that are easier with everyone in the same room. This takes around 30 minutes. Items can be ticket numbers or they can have some details.
@@ -44,6 +44,7 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 # Open floor
 
 Anything that doesn't belong anywhere else fits into open floor.
-
+* How does the team feel about our progress? (One at a time)
+* What do we need to prep for next semester?
 * Do we want to remove RPMfusion? Do we still need it?
-* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved? *decided to make a focus for the very beginning of next semester as we should have a first release by then*
+* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved? (I think this is connected to )-> *decided to make a focus for the very beginning of next semester as we should have a first release by then*
