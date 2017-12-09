@@ -18,5 +18,5 @@ sudo build-scripts/ci-build-mock.sh
 
 ## New Docker config for Jenkins (WIP)
 ```
-rm -rf out/ && docker build . --tag tigerosbuild && docker run -v "$(pwd)"/out:/app:z --privileged=true --network=bridge tigerosbuild
+rm -rf out/ && docker build . --rm --tag tigerosbuild && docker run -v "$(pwd)"/out:/app:z --privileged=true --network=bridge --rm --add-cap=CAP_SYS_ADMIN tigerosbuild
 ```
