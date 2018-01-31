@@ -24,14 +24,19 @@ Announcements are anything the rest of the team should know about, but doesn't n
 * 
 
 
-# Action items from last meeting
+# Current Tasks
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@axk4545**: Work with Tito for RPM Automation
-* **@ct-martin**: Work on TigerOS CI, move from LAN to DMZ
-*  **@Tjzabel21**: Work on adding Dash to Dock default theme (2/4 parts completed). Find out how to create a dconf schema for Dash to Dock package, and then how to enable it.
-
+* **@axk4545**:
+  * Work with Tito for RPM Automation
+* **@ct-martin**:
+  * Work on dev instance of TigerOS CI, move from LAN to DMZ
+* **@Tjzabel21**:
+  * Work on adding Dash to Dock default theme (2/4 parts completed) 
+  * Find out how to create a dconf schema for Dash to Dock package, and then how to enable it
+  * Add 24h time into kickstart as default
+ 
 
 # Tickets
 
@@ -44,7 +49,6 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* How does the team feel about our progress? (One at a time) _we did stuff, could do more_
+* What constitutes a first, working release?
 * Do we want to remove RPMfusion? Do we still need it? _move to non-foss section of manager_
-* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved? (I think this is connected to )-> *decided to make a focus for the very beginning of next semester as we should have a first release by then*
-* Relation to FOSS Project
+* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved?
