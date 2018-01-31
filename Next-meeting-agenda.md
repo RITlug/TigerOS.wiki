@@ -24,7 +24,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 * 
 
 
-# Current Tasks
+# Action Items
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
