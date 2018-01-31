@@ -28,7 +28,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
-* **@axk4545**: ??
+* **@axk4545**: Work with Tito for RPM Automation
 * **@ct-martin**: Work on TigerOS CI, move from LAN to DMZ
 *  **@Tjzabel21**: Work on adding Dash to Dock default theme (2/4 parts completed). Find out how to create a dconf schema for Dash to Dock package, and then how to enable it.
 
