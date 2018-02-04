@@ -1,3 +1,10 @@
+_Some legacy documentation can be found at:_
+
+[Building ISOs](https://github.com/RITlug/TigerOS/wiki/Building-ISOs)
+
+[Building RPMs](https://github.com/RITlug/TigerOS/wiki/Building-RPMs)
+***
+
 TigerOS currently has CI through a Jenkins CI server that triggers a run of the `ci-build-mock.sh` and `ci-build.sh` scripts on pushes to the master branch of this repo. 
 
 The scripts are meant to be run from the root folder of the repo (the same folder that `make-iso.sh` and `README.md` are in).
