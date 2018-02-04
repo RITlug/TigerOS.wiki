@@ -15,13 +15,6 @@ All files under /srv should be owned by the webserver and have appropriate perms
 ## Kickstart syntax reference
 [https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html)
 
-## common octal and rwx perms
-755 rwx rx rx                                                        
-744 rwx r  r  
-766 rwx rw rw 
-640 rw  r
-644 rw  r  r
-
 ## update repodata for new rpms
 
 sudo createrepo_c --update /path/to/arch/dir
