@@ -1,8 +1,7 @@
 [Home](https://github.com/RITlug/TigerOS/wiki)
-## User Docs
+## User Documentation
 [Connecting to RIT's Wireless Network](https://github.com/RITlug/TigerOS/wiki/Connecting-to-RIT's-Wireless-Network)
-## Dev Docs
-[TigerOS Development](https://github.com/RITlug/TigerOS/wiki/TigerOS-Development)
+## [TigerOS Development](https://github.com/RITlug/TigerOS/wiki/TigerOS-Development)
 
 [TigerOS Design](https://github.com/RITlug/TigerOS/wiki/TigerOS-Design)
 
