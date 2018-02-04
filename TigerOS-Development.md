@@ -1,6 +1,6 @@
 We can be found in IRC on #rit-tigeros on Freenode.
 
-Please see the sidebar for additional pages on TigerOS Development.
+_Reminder: testing/feature branches should be deleted when they are merged, unless further work will continue within them._
 
 _This page is a WIP_
 
