@@ -19,7 +19,7 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 
-* 
+* Move packages into their own repositories
 * 
 * 
 
@@ -33,14 +33,16 @@ During a meeting, action items might be assigned to team members for the next we
 
 **@ct-martin**
   * Work on dev instance of TigerOS CI, move from LAN to DMZ
+  * Update issue tracker/docs with new status
 
 **@Tjzabel21**
 * Work on adding Dash to Dock default theme (2/4 parts completed) 
 * Find out how to create a dconf schema for Dash to Dock package, and then how to enable it
-* Add 24h time into kickstart as default
 
 **@ReginaTL**
 * Organize design documentation
+
+**@kst123abc**
  
 
 # Tickets
