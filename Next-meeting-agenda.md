@@ -43,6 +43,7 @@ During a meeting, action items might be assigned to team members for the next we
 * Make PR for user-interface branch
 * Move specfile changelog up
 * Fix UI specfile
+* Logisim
 
 **@ReginaTL**
 * Organize design documentation
