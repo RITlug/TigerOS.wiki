@@ -11,7 +11,7 @@
 
 **Prolog**: active development
 
-*Anything else used by RIT that we don't have built-in*
+*Anything else used by RIT that we don't have built-in and is not provided by RIT or as a third party RPM*
 
 ***
 # Software used by RIT's departments (based on investigation)
