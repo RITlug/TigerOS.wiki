@@ -31,6 +31,7 @@ During a meeting, action items might be assigned to team members for the next we
 **@axk4545**
   * Work with Tito for RPM Automation
   * Work on separating packages
+  * Compartmentalize build machine?
 
 **@ct-martin**
   * Work on dev instance of TigerOS CI, move from LAN to DMZ
