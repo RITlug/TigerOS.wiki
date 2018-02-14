@@ -41,6 +41,8 @@ During a meeting, action items might be assigned to team members for the next we
 * Work on adding Dash to Dock default theme (2/4 parts completed) 
 * Find out how to create a dconf schema for Dash to Dock package, and then how to enable it
 * Make PR for user-interface branch
+* Move specfile changelog up
+* Fix UI specfile
 
 **@ReginaTL**
 * Organize design documentation
