@@ -46,7 +46,7 @@ During a meeting, action items might be assigned to team members for the next we
 * Logisim
 
 **@ReginaTL**
-* Organize design documentation
+* 
 
 **@kst123abc**
  
