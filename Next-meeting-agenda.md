@@ -32,7 +32,7 @@ During a meeting, action items might be assigned to team members for the next we
   * Work with Tito for RPM Automation
   * Work on separating packages
   * Compartmentalize build machine?
-    * Look at nvironment file
+    * Look at environment file
 
 **@ct-martin**
   * Work on dev instance of TigerOS CI, move from LAN to DMZ
