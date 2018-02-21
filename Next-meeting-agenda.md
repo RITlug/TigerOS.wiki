@@ -46,7 +46,7 @@ During a meeting, action items might be assigned to team members for the next we
 * Fix UI specfile
 * Logisim
 
-**@ReginaTL**
+**@gen1e**
 
 
 **@kst123abc**
