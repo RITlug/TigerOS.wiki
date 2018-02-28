@@ -47,7 +47,7 @@ During a meeting, action items might be assigned to team members for the next we
 * Logisim
 
 **@gen1e**
-
+* Working on survey questions and how to distribute it
 
 **@kst123abc**
 * Ansible Environment File
@@ -64,6 +64,7 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
+* Discuss potentially having commands scroll by/documentation for the install scripts
 * What constitutes a first, working release?
 * Do we want to remove RPMfusion? Do we still need it? _move to non-foss section of manager_
 * where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved?
