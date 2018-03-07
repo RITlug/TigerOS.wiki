@@ -19,8 +19,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 
-* Move packages into their own repositories
-* 
+* How has the package movement gone?
+* New TigerOS ISO!
 * 
 
 
@@ -30,7 +30,7 @@ During a meeting, action items might be assigned to team members for the next we
 
 **@axk4545**
   * Work with Tito for RPM Automation
-  * Work on separating packages
+  * ~Work on separating packages~
   * Compartmentalize build machine?
     * Look at environment file @kst123abc
 
@@ -39,12 +39,12 @@ During a meeting, action items might be assigned to team members for the next we
   * Update issue tracker/docs with new status
 
 **@Tjzabel21**
-* Work on adding Dash to Dock default theme (2/4 parts completed) 
-* Find out how to create a dconf schema for Dash to Dock package, and then how to enable it
-* Make PR for user-interface branch
-* Move specfile changelog up
-* Fix UI specfile
-* Logisim
+* Work on fixing default placement of dash
+* ~Find out how to create a dconf schema for Dash to Dock package, and then how to enable it~
+* ~Make PR for user-interface branch~
+* ~Move specfile changelog up~
+* ~Fix UI specfile~
+* Create rpm for Logisism
 
 **@gen1e**
 * Working on survey questions and how to distribute it
@@ -67,4 +67,6 @@ Anything that doesn't belong anywhere else fits into open floor.
 * Discuss potentially having commands scroll by/documentation for the install scripts
 * What constitutes a first, working release?
 * Do we want to remove RPMfusion? Do we still need it? _move to non-foss section of manager_
-* where do we want external contributors to focus their efforts? make a list or use labeling. did this get resolved?
+  * Call this 3rd party tools (similar to Ubuntu and others)?
+  * Install within Anaconda?
+* where do we want external contributors to focus their efforts? make a list or use labelling. did this get resolved?
