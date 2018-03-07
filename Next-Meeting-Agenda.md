@@ -59,12 +59,22 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
-* [First Release Milestone](https://github.com/RITlug/TigerOS/milestone/1)
-* Discuss potentially having commands scroll by/documentation for the install scripts
-* What constitutes a first, working release?
-* How has the package movement gone?
+* We should do a (full) UX analysis after break
+* [First Release Milestone](https://github.com/RITlug/TigerOS/milestone/1); What constitutes a first, working release?
+  * This will be a beta release since we're not as far as we'd like
+    * F27, GNOME (done)
+    * Scripts broken up
+      * What already exists working, more not _needed_
+    * Valid RPMs
+    * Nothing blatantly broken
+    * GTK GUI nice, but not required
+  * Formal first release
+    * GTK GUI needs to work
+    * Proper UX analysis done
+      * Changes made as needed based on analysis
+    * All metapackages and repackaging that we want are done
+* How has the package movement gone? _Have repos, otherwise slow_
 * Do we want to remove RPMfusion? Do we still need it? _move to non-foss section of manager_
   * Call this 3rd party tools (similar to Ubuntu and others)?
-  * Install within Anaconda?
-* where do we want external contributors to focus their efforts? make a list or use labelling. did this get resolved?
-* Maybe move Wiki to TigerOS website to host more content?
+* where do we want external contributors to focus their efforts? make a list or use labelling. did this get resolved? _defer until first release-ish_
+* Maybe move Wiki to TigerOS website to host more content? _discuss when doing beta release_
