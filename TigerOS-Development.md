@@ -14,12 +14,14 @@ _This page is a WIP_
 
 ## Policy
 
-To be added to the RITlug Org's TigerOS Team (which will give access to the TigerOS repos) you need to meet the following requirements:
+To be added to the RITlug Org's TigerOS Team (which will give access to the TigerOS repos) you need to meet the following guidelines:
 1. Be an active RITlug member
 2. Express an interest in the project and sit in on a meeting
 3. Submit a substantial contribution to the project. This can be one big thing or multiple smaller ones.
 4. All project members must be informed and have no significant objections
 5. The TigerOS Lead may waive any of the above on a case-by-case basis
+
+These guidelines are for the intent of protecting the TigerOS Project as a club project and **not** intended to prevent contribution from those willing to help.
 
 Access to the build host will be allowed to any project members who are working on RPM or ISO building and for who it is deemed as necessary by the Project Lead. Root access will only be given in very specific cases. Additionally, the Club President, Project Coordinator, and TigerOS Lead will have root access.
 
