@@ -29,21 +29,16 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 **@axk4545**
-  * Work with Tito for RPM Automation
+  * Work with @CoffeeFrame on stuff
   * ~Work on separating packages~
   * Compartmentalize build machine?
     * Look at environment file @kst123abc
 
 **@ct-martin**
-  * Work on dev instance of TigerOS CI, move from LAN to DMZ
-  * Update issue tracker/docs with new status
+  * (Unimportant) Work on personal dev instance of TigerOS CI, move from LAN to DMZ
 
 **@Tjzabel**
 * Work on fixing default placement of dash
-* ~Find out how to create a dconf schema for Dash to Dock package, and then how to enable it~
-* ~Make PR for user-interface branch~
-* ~Move specfile changelog up~
-* ~Fix UI specfile~
 * Create rpm for Logisim
 
 **@gen1e**
