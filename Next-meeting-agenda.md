@@ -38,7 +38,7 @@ During a meeting, action items might be assigned to team members for the next we
   * Work on dev instance of TigerOS CI, move from LAN to DMZ
   * Update issue tracker/docs with new status
 
-**@Tjzabel21**
+**@Tjzabel**
 * Work on fixing default placement of dash
 * ~Find out how to create a dconf schema for Dash to Dock package, and then how to enable it~
 * ~Make PR for user-interface branch~
