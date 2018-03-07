@@ -19,7 +19,11 @@ To be added to the RITlug repo you need to meet the following requirements:
 2. Express an interest in the project and sit in on a meeting
 3. Submit at least one substantial contribution to the project
 4. All project members must be informed and have no significant objections
-5. Project Lead may waive any of the above on a case-by-case basis
+5. The TigerOS Lead may waive any of the above on a case-by-case basis
+
+Access to the build host will be allowed to any project members who are working on RPM or ISO building and for who it is deemed as necessary by the Project Lead. Root access will only be given in very specific cases. Additionally, the Club President, Project Coordinator, and TigerOS Lead will have root access.
+
+Root access to the web server will be given to the Club President, Project Coordinator, and TigerOS Lead. Since the signing key (encrypted) will be stored on this VM, as well as it hosting the production ISOs and packages for the project, **no other members are permitted access to the web server**.
 
 ## Repo Branches
 `master`: The current stable release of TigerOS
