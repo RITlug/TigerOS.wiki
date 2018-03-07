@@ -17,7 +17,7 @@ _This page is a WIP_
 To be added to the RITlug repo you need to meet the following requirements:
 1. Be an active RITlug member
 2. Express an interest in the project and sit in on a meeting
-3. Submit at least one substantial contribution to the project
+3. Submit a substantial contribution to the project. This can be one big thing or multiple smaller ones.
 4. All project members must be informed and have no significant objections
 5. The TigerOS Lead may waive any of the above on a case-by-case basis
 
