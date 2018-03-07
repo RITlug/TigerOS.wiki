@@ -64,6 +64,7 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 
 Anything that doesn't belong anywhere else fits into open floor.
 
+* **[First Release Milestone](https://github.com/RITlug/TigerOS/milestone/1)**
 * Discuss potentially having commands scroll by/documentation for the install scripts
 * What constitutes a first, working release?
 * How has the package movement gone?
