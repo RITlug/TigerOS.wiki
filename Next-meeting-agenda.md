@@ -44,7 +44,7 @@ During a meeting, action items might be assigned to team members for the next we
 * ~Make PR for user-interface branch~
 * ~Move specfile changelog up~
 * ~Fix UI specfile~
-* Create rpm for Logisism
+* Create rpm for Logisim
 
 **@gen1e**
 * Working on survey questions and how to distribute it
