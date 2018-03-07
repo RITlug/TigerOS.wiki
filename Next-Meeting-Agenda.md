@@ -62,6 +62,7 @@ Tickets are where most of the meeting time is devoted to. This is when we discus
 Anything that doesn't belong anywhere else fits into open floor.
 
 * We should do a (full) UX analysis after break
+* Add wiki blurb for adding tigeros.repo if users wish to install our packages through dnf?
 * [First Release Milestone](https://github.com/RITlug/TigerOS/milestone/1); What constitutes a first, working release?
   * This will be a beta release since we're not as far as we'd like
     * F27, GNOME (done)
