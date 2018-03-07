@@ -14,7 +14,7 @@ _This page is a WIP_
 
 ## Policy
 
-To be added to the RITlug repo you need to meet the following requirements:
+To be added to the RITlug Org's TigerOS Team (which will give access to the TigerOS repos) you need to meet the following requirements:
 1. Be an active RITlug member
 2. Express an interest in the project and sit in on a meeting
 3. Submit a substantial contribution to the project. This can be one big thing or multiple smaller ones.
