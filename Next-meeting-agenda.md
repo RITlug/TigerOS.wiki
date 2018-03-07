@@ -19,8 +19,8 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 
-* How has the package movement gone?
 * New TigerOS ISO!
+* 
 * 
 
 
@@ -66,7 +66,9 @@ Anything that doesn't belong anywhere else fits into open floor.
 
 * Discuss potentially having commands scroll by/documentation for the install scripts
 * What constitutes a first, working release?
+* How has the package movement gone?
 * Do we want to remove RPMfusion? Do we still need it? _move to non-foss section of manager_
   * Call this 3rd party tools (similar to Ubuntu and others)?
   * Install within Anaconda?
 * where do we want external contributors to focus their efforts? make a list or use labelling. did this get resolved?
+* Maybe move Wiki to TigerOS website to host more content?
