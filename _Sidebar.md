@@ -1,6 +1,9 @@
 [Home](https://github.com/RITlug/TigerOS/wiki)
+
 ## User Documentation
+
 [Connecting to RIT's Wireless Network](https://github.com/RITlug/TigerOS/wiki/Connecting-to-RIT's-Wireless-Network)
+
 ## [TigerOS Development](https://github.com/RITlug/TigerOS/wiki/TigerOS-Development)
 
 [TigerOS Design](https://github.com/RITlug/TigerOS/wiki/TigerOS-Design)
@@ -8,5 +11,9 @@
 [TigerOS Packages & Software](https://github.com/RITlug/TigerOS/wiki/TigerOS-Packages-&-Software)
 
 [TigerOS CI](https://github.com/RITlug/TigerOS/wiki/TigerOS-CI)
+
 ## Internal
+
+[Roadmap](https://github.com/RITlug/TigerOS/wiki/Roadmap)
+
 [Meeting Agenda/Notes](https://github.com/RITlug/TigerOS/wiki/Next-meeting-agenda)
