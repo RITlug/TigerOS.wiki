@@ -1,0 +1,19 @@
+# [Switch to GNOME 3](https://github.com/RITlug/TigerOS/milestone/2) _(end of March)_
+Highlights:
+* GNOME instead of Cinnamon (compatibility issues w/ the latter)
+* Aesthetic changes (custom backgrounds, subjectively nicer fonts/theme)
+
+# [Beta Release](https://github.com/RITlug/TigerOS/milestone/4) _(mid-April)_
+Highlights:
+* F27, GNOME (done/mostly done)
+* Scripts broken up
+  * What already exists working, more not needed for this milestone
+* Valid RPMs
+* Nothing blatantly broken
+
+# [First Release](https://github.com/RITlug/TigerOS/milestone/1) _(late April/early May)_
+Highlights:
+* GTK GUI needs to work
+* Proper UX analysis (done, needs writeup)
+  * Make changes as needed based on analysis
+* All metapackages and repackaging that we want are done
