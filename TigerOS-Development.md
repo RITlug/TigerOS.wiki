@@ -39,3 +39,6 @@ Root access to the web server will be given to the Club President, Project Coord
 `nightly`: Branch for Dockerization of TigerOS building
 
 `nightly-f27`: To be deleted once `devel-f27` is verified as working
+
+### Web host directory structure
+`https(s)://mirrors.ritlug.com/[OS]/[release]/(iso/[arch]|packages)`
