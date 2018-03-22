@@ -41,25 +41,21 @@ The aim of this page is to present a comprehensive view of the goals of this pro
 
 # Context analysis
 
-```
-+-----------------+------------------------------------------------+-----------------------------------------------------+
 |                 | Helpful                                        | Harmful                                             |
-+-----------------+------------------------------------------------+-----------------------------------------------------+
-| Internal origin | * Complete Linux install                       | * Working on better organization/clear goals        |
+|-----------------|------------------------------------------------|-----------------------------------------------------|
+| **Internal origin** | * Complete Linux install                       | * Working on better organization/clear goals        |
 |                 | * Have people in many target programs          |                                                     |
 |                 | * We have the infrastructure to package things |                                                     |
 |                 | * We are able to to write software/scripts     |                                                     |
 |                 | * We can modify the base install               |                                                     |
-+-----------------+------------------------------------------------+-----------------------------------------------------+
-| External origin | * In target community                          | * Target audience needs software w/o packages       |
+| | | |
+| **External origin** | * In target community                          | * Target audience needs software w/o packages       |
 |                 | * Great FOSS software exists                   | * Fedora/build tools break too often                |
 |                 | * Many existing Linux/FOSS advocates           | * Course software specified by not-us               |
 |                 |   * inc. companies                             |   * Can't guarantee it runs on Linux                |
 |                 |                                                |   * Proprietary?                                    |
 |                 |                                                | * We can't control target community                 |
 |                 |                                                | * We can't control upstream software                |
-+-----------------+------------------------------------------------+-----------------------------------------------------+
-```
 
 # What do _we_ anticipate we'll have to deal with?
 
