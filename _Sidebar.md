@@ -6,6 +6,8 @@
 
 ## [TigerOS Development](https://github.com/RITlug/TigerOS/wiki/TigerOS-Development)
 
+[Roadmap](https://github.com/RITlug/TigerOS/wiki/Roadmap)
+
 [TigerOS Design](https://github.com/RITlug/TigerOS/wiki/TigerOS-Design)
 
 [TigerOS Packages & Software](https://github.com/RITlug/TigerOS/wiki/TigerOS-Packages-&-Software)
@@ -14,6 +16,6 @@
 
 ## Internal
 
-[Roadmap](https://github.com/RITlug/TigerOS/wiki/Roadmap)
+[User Analysis](https://github.com/RITlug/TigerOS/wiki/UX-Analysis)
 
 [Meeting Agenda/Notes](https://github.com/RITlug/TigerOS/wiki/Next-meeting-agenda)
