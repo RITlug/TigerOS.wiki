@@ -16,6 +16,6 @@
 
 ## Internal
 
-[User Analysis](https://github.com/RITlug/TigerOS/wiki/UX-Analysis)
+[User Analysis](https://github.com/RITlug/TigerOS/wiki/User-Analysis)
 
 [Meeting Agenda/Notes](https://github.com/RITlug/TigerOS/wiki/Next-meeting-agenda)
