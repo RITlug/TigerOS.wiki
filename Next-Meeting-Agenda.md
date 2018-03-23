@@ -36,7 +36,7 @@ During a meeting, action items might be assigned to team members for the next we
 
 **@ct-martin**
   * (Unimportant) Work on personal dev instance of TigerOS CI, move from LAN to DMZ
-  * Roadmap page based on meeting discussions
+  * ~Roadmap page based on meeting discussions~
   * ~UX analysis writeup~
 
 **@Tjzabel**
