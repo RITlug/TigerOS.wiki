@@ -29,7 +29,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 **@axk4545**
-  * Work with @CoffeeFrame on stuff
+  * ~Work with @CoffeeFrame on stuff~
   * ~Work on separating packages~
   * Compartmentalize build machine?
     * Look at environment file @kst123abc
@@ -40,7 +40,7 @@ During a meeting, action items might be assigned to team members for the next we
   * ~UX analysis writeup~
 
 **@Tjzabel**
-* Work on fixing default placement of dash
+* ~Work on fixing default placement of dash~
 * Create rpm for Logisim
 
 **@gen1e**
