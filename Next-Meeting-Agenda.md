@@ -20,7 +20,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 
 * New TigerOS ISO!
-* 3/21: Ditched normal agenda and did UX analysis
+* 3/28: Ditched normal agenda and did trial run of current progress
 * 
 
 
