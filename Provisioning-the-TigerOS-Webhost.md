@@ -8,7 +8,7 @@
   a. Alternatively you can leave the default and manually reset the password after the playbook runs.
 8. Run `ansible-playbook playbook.yml`
 9. The server is now provisioned.
-10. On your local machine, generate a new ssh keypair. Upload the public half to a pastebin such as [fpaste.org](https://fpaste.org).
+10. On your local machine, generate a new ssh keypair. Upload the public half to a pastebin such as [fpaste.org](https://paste.fedoraproject.org/).
 11. Use `wget` to download the raw paste to the VM and add it to `/home/mirror/.ssh/authorized_keys`.
 12. Disable password auth in `/etc/ssh/sshd_config` and restart `sshd`
 13. You should now be able to login to the VM remotely.
