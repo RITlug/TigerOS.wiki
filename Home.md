@@ -17,4 +17,4 @@ All files under /srv should be owned by the webserver and have appropriate perms
 
 ## update repodata for new rpms
 
-sudo createrepo_c --update /path/to/arch/dir
+sudo createrepo --update /path/to/arch/dir
