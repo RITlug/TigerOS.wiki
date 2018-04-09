@@ -21,6 +21,6 @@ sudo createrepo --update /path/to/arch/dir
 
 ## Importing new signing key
 
-https://www.debuntu.org/how-to-importexport-gpg-key-pair/
+http://giovannitorres.me/how-to-setup-an-rpm-signing-key.html
 
 Then set name in $HOME/.rpmmacros
