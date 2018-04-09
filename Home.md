@@ -21,5 +21,6 @@ sudo createrepo --update /path/to/arch/dir
 
 ## Importing new signing key
 
-https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/4/html/Step_by_Step_Guide/s1-gnupg-import.html
+https://www.debuntu.org/how-to-importexport-gpg-key-pair/
+
 Then set name in $HOME/.rpmmacros
