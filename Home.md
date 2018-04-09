@@ -18,3 +18,8 @@ All files under /srv should be owned by the webserver and have appropriate perms
 ## update repodata for new rpms
 
 sudo createrepo --update /path/to/arch/dir
+
+## Importing new signing key
+
+https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/4/html/Step_by_Step_Guide/s1-gnupg-import.html
+Then set name in $HOME/.rpmmacros
