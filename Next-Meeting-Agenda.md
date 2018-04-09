@@ -21,7 +21,7 @@ Announcements are anything the rest of the team should know about, but doesn't n
 
 * New TigerOS ISO!
 * 3/28: Ditched normal agenda and did trial run of current progress
-* 
+* We need to plan for ImagineRIT
 
 
 # Action Items
