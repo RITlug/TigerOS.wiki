@@ -1,4 +1,4 @@
-In general, TigerOS packages should follow the guidelines at [https://fedoraproject.org/wiki/Packaging:Guidelines](https://fedoraproject.org/wiki/Packaging:Guidelines) with the following exceptions: 
+In general, TigerOS packages should follow the guidelines at [https://fedoraproject.org/wiki/Packaging:Guidelines](https://fedoraproject.org/wiki/Packaging:Guidelines) with the following additions: 
 
 * TigerOS **MUST NOT** redistribute software that was originally under a license that does not permit redistribution.
 * TigerOS **MUST NOT** relicense said software to permit redistribution. 
