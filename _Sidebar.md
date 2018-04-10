@@ -14,6 +14,8 @@
 
 [TigerOS CI](https://github.com/RITlug/TigerOS/wiki/TigerOS-CI)
 
+[TigerOS Packaging Guidelines](https://github.com/RITlug/TigerOS/wiki/TigerOS-Packaging-Guidlines)
+
 ## Internal
 
 [User Analysis](https://github.com/RITlug/TigerOS/wiki/User-Analysis)
