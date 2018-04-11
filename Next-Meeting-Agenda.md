@@ -19,9 +19,9 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 Announcements are anything the rest of the team should know about, but doesn't need discussion. These should be read off by the meeting chair or project lead at the beginning of the meeting and should take about five minutes. Anything that needs to be discussed deeper should wait for tickets.
 
 
-* New TigerOS ISO!
-* 3/28: Ditched normal agenda and did trial run of current progress
 * We need to plan for ImagineRIT
+* 
+* 
 
 
 # Action Items
@@ -29,26 +29,21 @@ Announcements are anything the rest of the team should know about, but doesn't n
 During a meeting, action items might be assigned to team members for the next week. Anything that needs follow up from a previous meeting should be discussed here. Depending on how many previous action items there are, this could take 10-20 minutes.
 
 **@axk4545**
-  * ~Work with @CoffeeFrame on stuff~
-  * ~Work on separating packages~
   * Compartmentalize build machine?
-    * Look at environment file @kst123abc
+  * Set up Builder with Jenkins and Ansible (may not happen, but documenting)
 
 **@ct-martin**
   * (Unimportant) Work on personal dev instance of TigerOS CI, move from LAN to DMZ
-  * ~Roadmap page based on meeting discussions~
-  * ~UX analysis writeup~
 
 **@Tjzabel**
-* ~Work on fixing default placement of dash~
-* Create rpm for Logisim
+* Create rpm for Logisim (CSCI250 Version, not upstream)
+* Continue adding to TigerOS UI Tweaks
+* Check for any packages that need to be turned into RPMs
+* 12H time format probably needs to be RPM'ed
 
 **@gen1e**
 * Working on survey questions and how to distribute it
 
-**@kst123abc**
-* Ansible Environment File
- 
 
 # Tickets
 
