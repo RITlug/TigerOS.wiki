@@ -34,8 +34,6 @@ Root access to the web server will be given to the Club President, Project Coord
 
 `devel-f27`: Development branch for upgrading the base to Fedora 27. To be deleted once the PR for the f27 building gets merged
 
-`nginx-download`: Testing branch containing the Ansible Playbook for the download mirror & other provisioning resources, will be merged into devel (and then master) once it's ready
-
 `nightly`: Branch for Dockerization of TigerOS building
 
 `nightly-f27`: To be deleted once `devel-f27` is verified as working
