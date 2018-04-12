@@ -40,3 +40,12 @@ Root access to the web server will be given to the Club President, Project Coord
 
 ### Web host directory structure
 `https(s)://mirrors.ritlug.com/$os/$releasever/((packages/$basearch)|release)/`
+
+## Kickstart syntax reference
+[https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html)
+
+## Importing new signing key
+
+http://giovannitorres.me/how-to-setup-an-rpm-signing-key.html
+
+Then set name in $HOME/.rpmmacros
