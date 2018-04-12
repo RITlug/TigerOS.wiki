@@ -18,6 +18,8 @@
 
 ## Internal
 
+[TigerOS Leadership Transition Process](https://github.com/RITlug/TigerOS/wiki/TigerOS-Leadership-Transition-Process)
+
 [User Analysis](https://github.com/RITlug/TigerOS/wiki/User-Analysis)
 
 [Meeting Agenda/Notes](https://github.com/RITlug/TigerOS/wiki/Next-meeting-agenda)
