@@ -1,15 +1,40 @@
-# Welcome to the TigerOS wiki!
-For now this will act as a place for team members to put work flows that have no real home.
+TigerOS
+====================
 
-## Kickstart syntax reference
-[https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-kickstart-syntax.html)
+## Instructions
+### Setup 
+* Clone this repo
+```  
+  git clone https://github.com/RITlug/TigerOS.git
+```
 
-## update repodata for new rpms
+### Build the ISO
+From the directory where you cloned this repo run the commands below. You may need to preface it with `sudo` if you do not have root privileges.
+```
+chmod +x make-iso.sh
+./make-iso.sh
+```
+With a 3.40GHz dual core i3 CPU with hyperthreading enabled and 16GB of RAM, the build process after the initial build should take approximately 40 minutes to complete. The initial build time will vary based on specs. 
 
-sudo createrepo --update /path/to/arch/dir
+## Authors
 
-## Importing new signing key
+* Aidan Kahrs (Lead) <axk4545@rit.edu>
+* Josh Bicking (Tutorials and Scripts) <jhb2345@rit.edu>
+* Regina Locicero (Designer) <rtl3971@rit.edu>
+* Tim Zabel (Scripts and UI) <tjz8659@rit.edu>
+* Christian Martin (Build Automation) (find me on IRC)
 
-http://giovannitorres.me/how-to-setup-an-rpm-signing-key.html
 
-Then set name in $HOME/.rpmmacros
+## Tasks
+
+## Contributing
+Please see [CONTRIBUTING.md](CONTRIBUTING.md)
+## Resources
+
+* [RITlug website](http://ritlug.com)
+* [RITlug @ GitHub](https://github.com/RITlug)
+* [About Fedora Remixes](https://fedoraproject.org/wiki/Remix)
+* [Building ISOs With Livemedia Creator](https://fedoraproject.org/wiki/Livemedia-creator-_How_to_create_and_use_a_Live_CD)
+* [2017-02-24 Etherpad notes](https://etherpad.gnome.org/p/rit-remix-discussion)
+
+**Join the conversation! Find us on [#rit-tigeros](https://webchat.freenode.net/?channels=rit-tigeros) on the [Freenode IRC network](https://freenode.net/) for development discussions and support.**
