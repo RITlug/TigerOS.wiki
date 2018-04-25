@@ -1,1 +1,1 @@
-© CC-BY-SA 4.0 – 2017-2018, RIT Linux Users Group
+© CC-BY-SA 4.0 – 2018, RIT Linux Users Group
