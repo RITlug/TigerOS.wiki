@@ -5,7 +5,7 @@
 # Existing packages we're including
 
 # Packages we'd like to include but don't (yet)
-**Logisim**: [Project is no longer maintained](http://www.cburch.com/logisim/retire-note.html). Alternatives: [logisim-evolution](https://github.com/reds-heig/logisim-evolution), [Digital](https://github.com/hneemann/Digital), [BOOLR](https://github.com/GGBRW/BOOLR)
+**Logisim**: [Needs version 2.3.1 -- not upstream](http://www.cburch.com/logisim/retire-note.html).
 
 **jGrasp**: License incompatible. Alternatives: [DrJava](https://sourceforge.net/projects/drjava/)
 
