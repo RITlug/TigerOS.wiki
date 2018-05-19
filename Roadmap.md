@@ -5,15 +5,15 @@ Highlights:
 * GNOME instead of Cinnamon (compatibility issues w/ the latter)
 * Aesthetic changes (custom backgrounds, subjectively nicer fonts/theme)
 
-## [Beta Release](https://github.com/RITlug/TigerOS/milestone/4) _(mid-April)_
+## [Beta Release](https://github.com/RITlug/TigerOS/milestone/4) _(Fall Semester 2018)_
 Highlights:
-* F27, GNOME (done/mostly done)
+* F28, GNOME (done/mostly done)
 * Scripts broken up
   * What already exists working, more not needed for this milestone
 * Valid RPMs
 * Nothing blatantly broken
 
-## [First Release](https://github.com/RITlug/TigerOS/milestone/1) _(late April/early May)_
+## [First Release](https://github.com/RITlug/TigerOS/milestone/1) _(Spring Semester 2019)_
 Highlights:
 * GTK GUI needs to work
 * Proper UX analysis (done, needs writeup)
