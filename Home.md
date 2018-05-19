@@ -35,6 +35,5 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md)
 * [RITlug @ GitHub](https://github.com/RITlug)
 * [About Fedora Remixes](https://fedoraproject.org/wiki/Remix)
 * [Building ISOs With Livemedia Creator](https://fedoraproject.org/wiki/Livemedia-creator-_How_to_create_and_use_a_Live_CD)
-* [2017-02-24 Etherpad notes](https://etherpad.gnome.org/p/rit-remix-discussion)
 
 **Join the conversation! Find us on [#rit-tigeros](https://webchat.freenode.net/?channels=rit-tigeros) on the [Freenode IRC network](https://freenode.net/) for development discussions and support.**
