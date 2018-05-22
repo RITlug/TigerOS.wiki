@@ -14,7 +14,7 @@
 
 [TigerOS CI](https://github.com/RITlug/TigerOS/wiki/TigerOS-CI)
 
-[TigerOS Packaging Guidelines](https://github.com/RITlug/TigerOS/wiki/TigerOS-Packaging-Guidlines)
+[TigerOS RPM Packaging](https://github.com/RITlug/TigerOS/wiki/TigerOS-RPM-Packaging-Instructions)
 
 ## Internal
 
