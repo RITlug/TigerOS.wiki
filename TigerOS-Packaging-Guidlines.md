@@ -3,6 +3,7 @@ In general, TigerOS packages should follow the guidelines at [https://fedoraproj
 * TigerOS **MUST NOT** redistribute software that was originally under a license that does not permit redistribution.
 * TigerOS **MUST NOT** relicense said software to permit redistribution. 
 * All code contributed to TigerOS **MUST** be under a FOSS license and compatible with the licenses of the other parts of the system.
+* TigerOS RPM packages should follow the same design flow
 
 ## Special notes for creating a TigerOS package
 * Packages that do not replace upstream Fedora version should install into `/usr/local/bin` or an appropriate directory in accordance with the [FHS](http://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html).
