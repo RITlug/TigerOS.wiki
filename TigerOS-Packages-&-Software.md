@@ -5,7 +5,6 @@
 # Existing packages we're including
 
 # Packages we'd like to include but don't (yet)
-**Logisim**: [Needs version 2.3.1 -- not upstream](http://www.cburch.com/logisim/retire-note.html).
 
 **jGrasp**: License incompatible. Alternatives: [DrJava](https://sourceforge.net/projects/drjava/)
 
