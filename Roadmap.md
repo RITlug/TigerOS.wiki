@@ -1,6 +1,6 @@
 # Release Milestones
 
-## [Switch to GNOME 3](https://github.com/RITlug/TigerOS/milestone/2) _(end of March)_
+## ~[Switch to GNOME 3](https://github.com/RITlug/TigerOS/milestone/2) _(end of March)_~
 Highlights:
 * GNOME instead of Cinnamon (compatibility issues w/ the latter)
 * Aesthetic changes (custom backgrounds, subjectively nicer fonts/theme)
