@@ -7,11 +7,11 @@ Highlights:
 
 ## [Beta Release](https://github.com/RITlug/TigerOS/milestone/4) _(Fall Semester 2018)_
 Highlights:
-* F28, GNOME (done/mostly done)
-* Scripts broken up
+* ~F28, GNOME (done/mostly done)~
+* ~Scripts broken up~
   * What already exists working, more not needed for this milestone
 * Valid RPMs
-* Nothing blatantly broken
+* ~Nothing blatantly broken~
 
 ## [First Release](https://github.com/RITlug/TigerOS/milestone/1) _(Spring Semester 2019)_
 Highlights:
