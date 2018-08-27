@@ -19,6 +19,22 @@ The remainder of the semester will be devoted to preparing for ImagineRIT. After
 | Tickets                         | 30 min.       |
 | Open floor                      | Any time left |
 
+# Meeting 8/26 - special agenda; ignore everything from "Announcement" on
+
+* We're almost ready for the beta release
+* Minor (clarity) changes to roadmap page
+  * Moved issue milestones to match
+* We're going to use KGCOE GitLab for CI
+  * Code and issues will still be maintained on GitHub for easy accessibility to new users
+  * @ct-martin will handle getting KGCOE GitLab set up for CI & setting the builder & mirror set up for CI
+  * @Tjzabel will help with the build code
+* Need to merge @Tjzabel's code back to GitHub
+  * @ct-martin will do after reviewing with Josh
+* Look at having the default background with a more muted tone
+  * @Tjzabel has created a dark background alternative that has been approved as an alternative background choice but on some screens has too much black so default itself
+  * @gen1e will take charge of working on a new default with a muted background
+* We need to schedule regular meetings at a fixed location
+
 
 # Announcements
 
