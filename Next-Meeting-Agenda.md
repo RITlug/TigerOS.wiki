@@ -3,12 +3,6 @@ This page is used as a meeting agenda for the weekly TigerOS contributor meeting
 TigerOS contributors are encouraged to add any announcements or tickets they'd like to discuss to the agenda _before the meeting_.
 
 
-***
-The remainder of the semester will be devoted to preparing for ImagineRIT. After ImagineRIT, we will focus on retrospective.
-
-***
-
-
 # Agenda
 
 | Topic                           | Time          |
