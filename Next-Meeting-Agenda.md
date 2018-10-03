@@ -19,21 +19,27 @@ The remainder of the semester will be devoted to preparing for ImagineRIT. After
 | Tickets                         | 30 min.       |
 | Open floor                      | Any time left |
 
-# Meeting 8/26 - special agenda; ignore everything from "Announcement" on
+# Meeting 10/3 - special agenda; ignore everything from "Announcement" on
 
 * We're almost ready for the beta release
-* Minor (clarity) changes to roadmap page
-  * Moved issue milestones to match
-* We're going to use KGCOE GitLab for CI
+  * Targeting f29
+    * @Tjzabel is working on the upgrade
+* Most of scripts work has been done
+  * @jibby0 will work on continuing this
+* CI Updates
+  * ISO can now be built from Docker/CI (@ct-martin needs to test on the builder)
+  * KGCOE GitLab didn't work out, so using GitLab.com based on ^ working
   * Code and issues will still be maintained on GitHub for easy accessibility to new users
-  * @ct-martin will handle getting KGCOE GitLab set up for CI & setting the builder & mirror set up for CI
+  * @ct-martin will handle getting GitLab.com set up for CI & setting the builder & mirror set up for CI
+    * Waiting for another eboard password for GitLab.com <-> GitHub
   * @Tjzabel will help with the build code
-* Need to merge @Tjzabel's code back to GitHub
-  * @ct-martin will do after reviewing with Josh
 * Look at having the default background with a more muted tone
   * @Tjzabel has created a dark background alternative that has been approved as an alternative background choice but on some screens has too much black so default itself
   * @gen1e will take charge of working on a new default with a muted background
-* We need to schedule regular meetings at a fixed location
+  * @gen1e has photos from @ct-martin to work on campus photo backgrounds
+* Cleaned up issues
+* @ct-martin's Hacktoberfest goal is the website (inc. docs location)
+* **We are meeting 3-4pm on Wednesdays, recurring location TBD**
 
 
 # Announcements
