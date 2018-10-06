@@ -16,6 +16,8 @@
 
 [TigerOS RPM Packaging](https://github.com/RITlug/TigerOS/wiki/TigerOS-RPM-Packaging-Instructions)
 
+[TigerOS Upgrade Process](https://github.com/RITlug/TigerOS/wiki/TigerOS-Upgrade-Process)
+
 ## Internal
 
 [TigerOS Leadership Transition Process](https://github.com/RITlug/TigerOS/wiki/TigerOS-Leadership-Transition-Process)
