@@ -13,27 +13,16 @@ TigerOS contributors are encouraged to add any announcements or tickets they'd l
 | Tickets                         | 30 min.       |
 | Open floor                      | Any time left |
 
-# Meeting 10/3 - special agenda; ignore everything from "Announcement" on
+# Meeting 10/10 - special agenda; ignore everything from "Announcement" on
 
-* We're almost ready for the beta release
-  * Targeting f29
-    * @Tjzabel is working on the upgrade
-* Most of scripts work has been done
-  * @jibby0 will work on continuing this
-* CI Updates
-  * ISO can now be built from Docker/CI (@ct-martin needs to test on the builder)
-  * KGCOE GitLab didn't work out, so using GitLab.com based on ^ working
-  * Code and issues will still be maintained on GitHub for easy accessibility to new users
-  * @ct-martin will handle getting GitLab.com set up for CI & setting the builder & mirror set up for CI
-    * Waiting for another eboard password for GitLab.com <-> GitHub
-  * @Tjzabel will help with the build code
-* Look at having the default background with a more muted tone
-  * @Tjzabel has created a dark background alternative that has been approved as an alternative background choice but on some screens has too much black so default itself
-  * @gen1e will take charge of working on a new default with a muted background
-  * @gen1e has photos from @ct-martin to work on campus photo backgrounds
-* Cleaned up issues
-* @ct-martin's Hacktoberfest goal is the website (inc. docs location)
-* **We are meeting 3-4pm on Wednesdays, recurring location TBD**
+**Target release for beta: 10/31**
+
+To-do for beta release:
+* @jibby0 will work on breaking up the scripts package
+* @Tjzabel will work on F29 upgrade & continue working on planning/first version of GitLab CI jobs
+* @gen1e will work on the new TigerOS Backgrounds (desaturated/muted orange, picture backgrounds)
+* @ct-martin will set up the GitLab Runner
+* @ct-martin will make the new TigerOS website
 
 
 # Announcements
