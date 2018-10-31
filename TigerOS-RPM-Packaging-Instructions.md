@@ -16,6 +16,8 @@ To build option 2, you first need to follow these steps:
 
 The RPM and source RPM will then be created, with the RPM being within the noarch/ directory. 
 
+All TigerOS packages MUST be signed before they can be used on the mirror. Instructions on generating a GPG key for signing packages [can be found here](http://giovannitorres.me/how-to-setup-an-rpm-signing-key.html).
+
 ## Packaging Guidelines
 In general, TigerOS packages should follow the guidelines at [https://fedoraproject.org/wiki/Packaging:Guidelines](https://fedoraproject.org/wiki/Packaging:Guidelines) with the following additions: 
 
